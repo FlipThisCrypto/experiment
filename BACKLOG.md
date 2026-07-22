@@ -4,8 +4,7 @@ This backlog contains only validated requirements and remaining needs, not specu
 
 ## High Priority
 
-- [ ] Core application structure (routing, navigation)
-- [ ] Dashboard component with key metrics
+- [ ] Dashboard component with real data integration
 - [ ] User authentication system
 - [ ] Database integration (e.g., Supabase)
 - [ ] Deployment pipeline
@@ -13,15 +12,15 @@ This backlog contains only validated requirements and remaining needs, not specu
 ## Medium Priority
 
 - [ ] Offline support
-- [ ] Accessibility features
+- [ ] Accessibility features (WCAG AA compliance)
 - [ ] Mobile responsive design
 - [ ] Performance optimization
-- [ ] Error boundaries and recovery
+- [ ] Error boundaries and error recovery
 
 ## Low Priority
 
 - [ ] Analytics integration
 - [ ] Email notifications
-- [ ] Dark mode
+- [ ] Dark mode support
 - [ ] Keyboard navigation
 - [ ] Browser extensions support
