@@ -1,10 +1,8 @@
-import React from 'react';
-
-interface LayoutProps {
+export interface LayoutProps {
   children: React.ReactNode;
 }
 
-export const Layout: React.FC<LayoutProps> = ({ children }) => {
+export const Layout = ({ children }: LayoutProps) => {
   return (
     <div className="layout">
       <nav className="layout-nav">
