@@ -1,5 +1,6 @@
 import React from 'react';
 import { useDashboard } from '../context/DashboardContext';
+import '../styles/dashboard.css';
 
 export const Dashboard: React.FC = () => {
   const { metrics, activity, loading } = useDashboard();
