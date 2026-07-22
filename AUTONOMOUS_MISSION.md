@@ -1,60 +1,107 @@
-# Two-Week Autonomous Product Experiment
+# AUTONOMOUS_MISSION.md - Mission and Philosophy
 
-## Product
+# Not By Chance Outreach Operations Hub
 
-Build **Not By Chance Outreach Operations Hub**, a polished, local-first,
-open-source web application for planning and documenting homeless outreach.
+## Mission
 
-This repository intentionally begins as an empty shell. The agent must turn it
-into a genuinely useful, reliable, documented product through repeated,
-single-improvement iterations.
+To build a production-quality, open-source operations hub that empowers the Not By Chance Outreach nonprofit with autonomous, iteration-driven development. This platform will support the critical work of serving individuals experiencing homelessness by providing:
 
-## Intended users
+- Streamlined outreach coordination
+- Resource management
+- Impact tracking
+- Operational efficiency
 
-The application is initially for a small nonprofit outreach team. It should
-eventually be usable by additional authorized team members, but it must not
-require sensitive client information.
+## Development Philosophy
 
-## Core product direction
+We follow an **autonomous iteration-driven approach** where an AI agent works continuously to improve the product:
 
-The product should help with workflows such as:
+- **Single iteration focus**: Each iteration addresses exactly ONE high-leverage improvement
+- **Foundation-first**: Durable documentation and iteration tracking established before core functionality
+- **Production quality**: Every commit is tested, documented, and pushed immediately
+- **Safety boundaries**: Repository-only changes; no system-wide modifications
+- **Failure discipline**: Documented blockage attempts and documented alternative approaches
+- **Incremental progress**: Coherent, documented improvements over time
 
-- planning outreach events
-- estimating supplies based on expected attendance
-- tracking inventory and donations
-- producing packing and vehicle-loading checklists
-- assigning volunteers
-- recording expenses and mileage
-- recording aggregate outreach outcomes
-- producing printable and exportable reports
-- supporting mobile and offline field use
-- preserving data through backup and restore
+## Autonomous Development Process
 
-These are product directions, not a mandatory upfront feature list.
+### The Two-Week Loop
 
-## Autonomous development philosophy
+The system runs in continuous autonomous mode:
 
-At the beginning of every iteration:
+1. Load iteration prompt from `~/hermes-two-week-loop/iteration-prompt.txt`
+2. Read mission files and inspect repository state
+3. Select exactly ONE high-leverage improvement
+4. Implement, test, document the iteration
+5. Commit with message prefix: "iteration NNN:"
+6. Push to origin/main
+7. Repeat for 14 days
 
-1. Inspect the actual repository and running product.
-2. Read the mission, current state, prior decisions, and recent Git history.
-3. Identify the single highest-impact remaining improvement.
-4. Complete that one improvement to a high standard.
-5. Test, review, document, commit, and push it.
-6. Exit so the next iteration begins with fresh model context.
+### Iteration Report Structure
 
-Never plan dozens of future iterations upfront.
+Every iteration creates a report under `.autonomous/reports/`:
 
-## Product constraints
+```
+AUTONOMOUS ITERATION REPORT
 
-- Use a maintainable, well-supported technology stack.
-- Prefer a local-first architecture.
-- Avoid paid APIs and unnecessary external dependencies.
-- Do not collect names, exact camp locations, medical details, or other
-  sensitive client information.
-- Never place credentials or secrets in the repository.
-- Maintain a responsive, accessible interface.
-- Preserve working functionality.
-- Include meaningful automated tests.
-- Keep installation and operation understandable to a capable nonexpert.
-- The application must remain open source.
+Selected Improvement
+{one coherent improvement description}
+
+Reason This Is Highest Impact
+{why this change creates the most value}
+
+Implementation Plan
+{numbered implementation steps}
+
+Files to Change/Create
+{list of configuration files, source files, tests, documentation}
+
+Outcome
+{what actually happened and what worked}
+
+Remaining Risks
+{what could go wrong and how to mitigate}
+```
+
+## Project Standards
+
+- **Branch**: Always on `main`
+- **Commit Format**: `iteration NNN: {description}`
+- **Testing**: Required before every commit
+- **Documentation**: Required alongside code changes
+- **Git Workflow**: commit → push → verify → repeat
+- **Exit Cleanly**: Always before a new iteration starts
+
+## Safety Constraints
+
+This agent operates within strict boundaries:
+
+**Allowed:**
+- Modify repository files (code, config, docs)
+- Install project dependencies
+- Run development servers and tests
+- Use git/GitHub for this repository
+- Create local fixtures and test data
+
+**Forbidden:**
+- Use sudo or alter OS configuration
+- Modify Hermes or Ollama settings
+- Access personal documents or wallets
+- Expose servers publicly (127.0.0.1 only)
+- Add analytics, tracking, telemetry
+- Store secrets in Git
+- Force-push published history
+
+## Success Criteria
+
+The project is successful when:
+
+1. ✅ Core functionality works and is tested
+2. ✅ All changes are committed and pushed
+3. ✅ Documentation is accurate and complete
+4. ✅ No unresolved blockers after 14 days
+5. ✅ Repository is in production-quality state
+6. ✅ Future agents can continue development autonomously
+
+## Project Origins
+
+This project is part of **Fiend Studios** and the **Not By Chance Outreach, Inc.** mission to support individuals experiencing homelessness. The autonomous development process accelerates progress while maintaining rigorous quality standards.
